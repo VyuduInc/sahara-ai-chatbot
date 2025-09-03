@@ -1,0 +1,34 @@
+# DigitalOcean App Platform deployment configuration
+# This file deploys Sahara AI to DigitalOcean hosting
+
+name: sahara-ai-chatbot
+services:
+- name: sahara-ai-backend
+  source_dir: /
+  github:
+    repo: your-username/sahara-ai-chatbot
+    branch: main
+  run_command: node functional_sahara_ai_backend.js
+  environment_slug: node-js
+  instance_count: 1
+  instance_size_slug: basic-xxs
+  envs:
+  - key: SAHARA_AI_ACCESS_KEY
+    value: lSFzdj2YOy0FNOgyIMpHyiTTTFZM1Gwr
+    type: SECRET
+  - key: NODE_ENV
+    value: production
+  - key: PORT
+    value: "8080"
+  http_port: 8080
+  routes:
+  - path: /
+  cors:
+    allow_origins:
+    - "*"
+    allow_methods:
+    - GET
+    - POST
+    - OPTIONS
+    allow_headers:
+    - "*"

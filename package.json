@@ -1,0 +1,30 @@
+{
+  "name": "sahara-ai-functional",
+  "version": "2.0.0",
+  "description": "Functional Sahara AI chatbot with DigitalOcean Gradient AI Platform integration",
+  "main": "functional_sahara_ai_backend.js",
+  "scripts": {
+    "start": "node functional_sahara_ai_backend.js",
+    "dev": "nodemon functional_sahara_ai_backend.js",
+    "test": "echo \"No tests yet\" && exit 0",
+    "deploy": "git push origin main"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "sahara-ai",
+    "xrpl",
+    "blockchain",
+    "chatbot",
+    "digitalocean",
+    "ai-agent"
+  ],
+  "author": "Sahara AI Team",
+  "license": "MIT"
+}
