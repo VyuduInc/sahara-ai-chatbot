@@ -3,7 +3,7 @@ services:
 - name: web
   source_dir: /
   github:
-    repo: yourusername/sahara-ai-chatbot
+    repo: VyuduInc/sahara-ai-chatbot
     branch: main
     deploy_on_push: true
   run_command: node functional_sahara_ai_backend.js

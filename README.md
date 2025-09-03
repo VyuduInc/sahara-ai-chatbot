@@ -2,7 +2,7 @@
 
 A fully functional AI-powered chatbot with deep XRPL knowledge, cross-chain expertise, and real-time market data integration. Built for DigitalOcean's Gradient AI Platform.
 
-[![Deploy to DigitalOcean](https://img.shields.io/badge/Deploy%20to%20DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)](https://cloud.digitalocean.com/apps/new?repo=https://github.com/yourusername/sahara-ai-chatbot)
+[![Deploy to DigitalOcean](https://img.shields.io/badge/Deploy%20to%20DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)](https://cloud.digitalocean.com/apps/new?repo=https://github.com/VyuduInc/sahara-ai-chatbot)
 
 ## ✨ Live Demo
 
